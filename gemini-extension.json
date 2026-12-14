@@ -1,7 +1,7 @@
 {
   "name": "posty",
   "version": "1.0.0",
-  "description": "Write, schedule and publish social media posts with Posty: Facebook, Instagram, X, LinkedIn, TikTok, Threads, Bluesky, Telegram, Discord, Slack and Pinterest. Preview every post per account, announce releases from your changelog, and manage your content calendar.",
+  "description": "Write, schedule and publish social media posts with Posty: Facebook, Instagram, X, LinkedIn profiles and company pages, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business Profile, Telegram, Discord, Slack, Mastodon, Pixelfed, Tumblr, WordPress, Ghost, DEV, Google Chat and Microsoft Teams. Preview every post per account, announce releases from your changelog, and manage your content calendar.",
   "mcpServers": {
     "posty": {
       "httpUrl": "https://api.posty.hu/mcp-oauth"

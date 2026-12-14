@@ -1,8 +1,8 @@
 # Posty extension for Gemini CLI
 
 Write, schedule and publish social media posts from Gemini CLI with
-[Posty](https://posty.hu): Facebook, Instagram, X, LinkedIn, TikTok,
-Threads, Bluesky, Telegram, Discord, Slack and Pinterest. Posty previews every post per
+[Posty](https://posty.hu): Facebook, Instagram, X, LinkedIn profiles and company pages, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business Profile, Telegram, Discord, Slack, Mastodon, Pixelfed, Tumblr, WordPress, Ghost, DEV, Google Chat and Microsoft Teams. YouTube videos are saved as drafts that you
+publish in Posty. Posty previews every post per
 account (name, @handle, local publish time, character count) and creates it
 only after you confirm.
 

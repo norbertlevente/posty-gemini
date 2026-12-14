@@ -1,6 +1,6 @@
 ---
 name: posty
-description: Write, preview, schedule, list and cancel social media posts with Posty's MCP tools (Facebook, Instagram, X, LinkedIn, TikTok, Threads, Bluesky, Telegram, Discord, Slack, Pinterest). Use for anything about posting, scheduling, a content calendar, or announcing a release or a feature on social media.
+description: Write, preview, schedule, list and cancel social media posts with Posty's MCP tools (Facebook, Instagram, X, LinkedIn profiles and company pages, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business Profile, Telegram, Discord, Slack, Mastodon, Pixelfed, Tumblr, WordPress, Ghost, DEV, Google Chat and Microsoft Teams). Use for anything about posting, scheduling, a content calendar, or announcing a release or a feature on social media.
 ---
 
 # Posty
@@ -35,6 +35,10 @@ paste a key into the chat and do not install a CLI for this.
 - Entries after the first in `postsAndComments` are a thread on X, Threads and
   Bluesky, and comments on LinkedIn and Facebook. Ask which the user wants.
 - X posts get no links; `preview_post` lists the links it would remove.
+- YouTube is drafts only: a YouTube post made here is always saved as a draft,
+  even when the user asks to schedule or publish it. Tell the user before you
+  save it (`preview_post` warns too). `create_post` returns a link to the
+  draft; give it to the user, who opens it and presses Schedule or Post now.
 - `list_posts` answers "what is scheduled". `delete_post` cancels one channel
   of a post before it publishes; pass `allChannels: true` only when the user
   wants every channel. Ask before you delete.

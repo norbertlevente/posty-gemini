@@ -1,7 +1,7 @@
 # Posty
 
 The `posty` MCP server schedules and publishes social media posts to the
-user's connected channels (Facebook, Instagram, X, LinkedIn, TikTok, YouTube,
+user's connected channels (Facebook, Instagram, X, LinkedIn, TikTok,
 Threads, Bluesky, Telegram, Discord, Slack, Pinterest). On first use Gemini CLI opens
 Posty's sign-in page in the browser; there is no key to paste.
 
